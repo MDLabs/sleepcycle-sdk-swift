@@ -20,18 +20,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SleepCycleSDK",
-            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3-beta2/SleepCycleSDK-1.5.3-beta2.zip",
-            checksum: "a9e2b9b909101b770d12998abd54fef6578a629b249097043ed8343ceb0491cc"
+            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3/SleepCycleSDK-1.5.3.zip",
+            checksum: "b9ffe28cb44ceb160744845b39773cc1e3c23f8a1be47d2facce0e27b7da696e"
         ),
         .binaryTarget(
             name: "SleepCycleObjC",
-            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3-beta2/SleepCycleObjC-1.5.3-beta2.zip",
-            checksum: "ee6573e20140c2fb381da0105f869b9a15c43c63ad3db49649d4fd2a43533626"
+            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3/SleepCycleObjC-1.5.3.zip",
+            checksum: "9d2250122fd17914efd9a49e4331eb79d097d08cf44bace5489abb0af2ee77c4"
         ),
         .binaryTarget(
             name: "SleepCycleSDKSlim",
-            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3-beta2/SleepCycleSDKSlim-1.5.3-beta2.zip",
-            checksum: "12a4489463b366bdf026850b3f5fc2b2cb3ba3f2f07db97d82c4b0f02bceec47"
+            url: "https://github.com/MDLabs/sleepcycle-sdk-swift/releases/download/v1.5.3/SleepCycleSDKSlim-1.5.3.zip",
+            checksum: "648791ef1810cf79e1dc0482bcb493d745f72b1541a9e0e2fc39fad0a8b556ed"
         )
     ]
 )
